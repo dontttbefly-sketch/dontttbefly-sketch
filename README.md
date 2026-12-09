@@ -135,8 +135,6 @@ AI 求职工作台：写简历、对岗位、投简历、攒经历，都在一�
 | 仓库 | 类型 | 一句话 |
 |---|---|---|
 | [dontttbefly-sketch](https://github.com/dontttbefly-sketch/dontttbefly-sketch) | 主页 | 这份 README 与作品集站点 |
-| [feishu-review-forwarder](https://github.com/dontttbefly-sketch/feishu-review-forwarder) | 公司项目 | 飞书差评自动转发 |
-| [taobao-live-inspector](https://github.com/dontttbefly-sketch/taobao-live-inspector) | 公司项目 · 可在线演示 | 淘宝直播 AI 巡检与复盘 |
 | [vibe-shelf](https://github.com/dontttbefly-sketch/vibe-shelf) | 精选 · 可在线体验 | 知识书架：把项目源码写成一本可以划词提问的书 |
 | [resume-ai](https://github.com/dontttbefly-sketch/resume-ai) | 精选 · 可在线体验 | 简历工作台：改简历、对岗位、投简历、攒经历 |
 | [import-to-photos](https://github.com/dontttbefly-sketch/import-to-photos) | 精选 · 工具 | macOS 截图/图片一键导入 iCloud 相册 |
