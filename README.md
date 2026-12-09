@@ -84,15 +84,6 @@ AI 求职工作台：写简历、对岗位、投简历、攒经历，都在一�
 - AI 协作协议：AI 通过访谈生成本地暂存的提纲，用户逐项确认才写入正式的「项目 → 目标 → 事项」，AI 永远不能直接写正式数据。
 - 用架构决策记录（ADR）约束性能与写入边界，核心模块有单元测试覆盖。
 
-### 公司项目
-
-在电商公司一线做的业务工具，多数在私有仓库：
-
-- **蓝禾学 · 部门学习平台** `私有仓库`：新人培训平台，每门课是视频 + 思维导图 + PPT，新人每天解锁一关。React 19 + TypeScript。
-- **智能转化知识库** `私有仓库`：把公司源表清洗、组织成可直接上传的标准知识库，约 1000 工时的整理压到 16 工时。
-- **[飞书客服差评转发器](https://github.com/dontttbefly-sketch/feishu-review-forwarder)**：差评告警按客服账号自动原话私聊转发，客服查看一条差评从 3 分钟缩到 5 秒。
-- **[淘宝直播 AI 巡检系统](https://github.com/dontttbefly-sketch/taobao-live-inspector)**：自动录制、语音转写、高亮切片、出复盘报告，上线后直播极限词减少 80%。[→ 在线演示](https://dontttbefly-sketch.github.io/taobao-live-inspector/)
-
 ### 练习项目
 
 <a href="https://dontttbefly-sketch.github.io/Xingtu-Targets/"><img src="assets/project-thumbnails/xingtu-overview.webp" width="49%" alt="星图目标管理"></a> <a href="https://dontttbefly-sketch.github.io/dontttbefly-sketch/brick-breaker/"><img src="assets/project-thumbnails/brick-breaker-screenshot.webp" width="49%" alt="霓虹破壁"></a>
