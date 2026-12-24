@@ -32,16 +32,16 @@
 
 ### 精选项目
 
-#### 1 · [空杯记账 / kongbei-bookkeeping](https://github.com/dontttbefly-sketch/kongbei-bookkeeping)
+#### 1 · 空杯记账
 
-<a href="https://github.com/dontttbefly-sketch/kongbei-bookkeeping"><img src="assets/project-thumbnails/kongbei-bookkeeping.webp" width="100%" alt="空杯记账：周视图、月视图日历、某天明细"></a>
+<img src="assets/project-thumbnails/kongbei-bookkeeping.webp" width="100%" alt="空杯记账早期版本：周视图、月视图日历、某天明细">
 
-付完款按一下手机侧边的操作按钮：快捷指令截屏认出金额，选个类目，这一笔就记进自己的飞书多维表格；主屏幕上的看板按周、按月看花在哪。自己每天在用，开源出来，谁都能免费搭一套。
+从 iPhone 快捷指令和飞书多维表格记账开始，逐步演进为原生 iOS 个人财务管理应用。
 
-- 快捷指令 → Vercel 接口 → 飞书多维表格；看板是装在主屏幕上的网页 App：周 / 月切换、日历热力图、点某天看明细、点一笔就能改账。
-- 新手引导把装快捷指令压到三步：一个按钮复制专属记账地址、打开快捷指令；真收到第一笔才算装好。
-- React 19 + TypeScript + Vite，接口零依赖；README 里一键部署到 Vercel，账和口令都在自己手里。
-- **[→ 开源仓库](https://github.com/dontttbefly-sketch/kongbei-bookkeeping)** · [README 里有动图演示](https://github.com/dontttbefly-sketch/kongbei-bookkeeping#readme)
+- 记录与回顾收支、分类和时间趋势。
+- 围绕日常消费、项目消费和预算规划持续迭代。
+- 下图及项目介绍中的演示为早期版本，使用的是示例账目。
+- [→ 项目介绍](https://dontttbefly-sketch.github.io/dontttbefly-sketch/#project/kongbei-bookkeeping) · 当前原生版本源码暂不公开。
 
 #### 2 · [知识书架 / vibe-shelf](https://github.com/dontttbefly-sketch/vibe-shelf)
 
