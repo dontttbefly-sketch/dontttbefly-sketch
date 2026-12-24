@@ -41,7 +41,7 @@
 - 记录与回顾收支、分类和时间趋势。
 - 围绕日常消费、项目消费和预算规划持续迭代。
 - 下图及项目介绍中的演示为早期版本，使用的是示例账目。
-- [→ 项目介绍](https://dontttbefly-sketch.github.io/dontttbefly-sketch/#project/kongbei-bookkeeping) · 当前原生版本源码暂不公开。
+- [→ 项目介绍](https://dontttbefly-sketch.github.io/dontttbefly-sketch/#project/kongbei-bookkeeping) · [历史网页版开源源码与部署教程](https://github.com/dontttbefly-sketch/kongbei-bookkeeping-web) · 最新原生 iOS 版本源码暂不公开。
 
 #### 2 · [知识书架 / vibe-shelf](https://github.com/dontttbefly-sketch/vibe-shelf)
 
