@@ -20,15 +20,18 @@
 <p><img src="./assets/readmes/xingtu-targets/03-starfield-goals-review.webp" alt="今晚复盘" width="1440" height="900" loading="lazy" decoding="async"></p>
 <h2 id="user-content-当前功能">当前功能</h2>
 <ul>
-<li>可视化星图：目标以恒星形式展示，routine 以轨道和行星形式围绕目标呈现。</li>
-<li>目标管理：创建目标、编辑目标、设置开始日期和截止日期、标记目标完成。</li>
+<li>多项目总览：所有项目以卡片并列展示，含完成率、里程碑进度、下一步行动、本周点亮趋势和临期提醒。</li>
+<li>系统推进：每个项目可设置里程碑轨道（阶段拆分）和「下一步行动」，让推进有阶段、有抓手。</li>
+<li>每周项目小结：在项目总览中按周汇总各项目推进情况（本周 vs 上周趋势）。</li>
+<li>可视化星图：项目以恒星形式展示，routine 以轨道和行星形式围绕项目呈现。</li>
+<li>项目管理：创建项目、编辑项目、设置开始日期和截止日期、标记项目完成。</li>
 <li>routine 管理：支持每日 routine 与每周固定次数 routine。</li>
-<li>今日点亮：在目标详情或星图近景中快速完成当日 routine。</li>
-<li>今晚复盘：集中查看当天应完成的 routine，并支持最近 7 天补记。</li>
-<li>临时事项：给目标添加一次性任务，适合临时推进点。</li>
-<li>数据舱：显示本地数据状态、目标/routine/事项/打卡数量。</li>
-<li>本地备份：支持 JSON 导出与导入，便于迁移和长期保存。</li>
-<li>本地持久化：Web 版使用浏览器本地存储保存星图数据。</li>
+<li>今日点亮：在项目详情或星图近景中快速完成当日 routine。</li>
+<li>今晚复盘：集中查看当天应完成的 routine，支持最近 7 天补记，并显示本次复盘点亮进度。</li>
+<li>临时事项：给项目添加一次性任务，适合临时推进点。</li>
+<li>数据舱：显示本地数据状态、项目/routine/事项/打卡数量。</li>
+<li>本地备份：支持 JSON 导出与导入（v2 格式，兼容导入 v1 旧备份并自动迁移），便于迁移和长期保存。</li>
+<li>本地持久化：Web 版使用浏览器本地存储保存星图数据，旧 v1 数据会在打开时自动升级为 v2。</li>
 <li>PWA 基础：Web 版包含 manifest 与 service worker，可作为渐进式 Web 应用继续完善。</li>
 </ul>
 <h2 id="user-content-工程结构">工程结构</h2>
@@ -97,7 +100,7 @@ npm run e2e</pre></div>
 <p>当前标准框架已经建立，后续按 TestFlight / App Store 发布流程继续完善。纯 Swift 规则层可以通过 SwiftPM runner 验证：</p>
 <div class="md-code" data-lang="source-shell"><pre><span class="pl-c1">cd</span> ios/StarfieldGoals
 swift run StarfieldGoalsCoreChecks</pre></div>
-<p>覆盖方向包括日期区间、7 天补打窗口、每日/每周 routine 展示、目标统计和 Web PWA <code>AppState version: 1</code> JSON 导入导出。</p>
+<p>覆盖方向包括日期区间、7 天补打窗口、每日/每周 routine 展示、目标统计和 Web PWA <code>AppState version: 2</code> JSON 导入导出（v2 备份含里程碑与下一步行动；iOS 端如需消费 v2 备份，需同步升级解析）。</p>
 <h2 id="user-content-macos-原生版">macOS 原生版</h2>
 <p>macOS 版位于 <code>macos/StarfieldGoals/</code>，目标是构建真正的 SwiftUI 原生 macOS App，不使用 Electron，也不使用 WKWebView 套壳。</p>
 <p>用 Xcode 打开：</p>

@@ -52,16 +52,20 @@
 </ul>
 <p><img src="./assets/readmes/resume-ai/04-pool.webp" alt="岗位池：实习僧岗位按匹配度排序" width="1600" height="1000" loading="lazy" decoding="async"></p>
 <h3 id="user-content-投递网页看进度改设置执行器自动投">投递：网页看进度、改设置，执行器自动投</h3>
-<p><img src="./assets/readmes/resume-ai/05-deliver.webp" alt="投递视图：当前岗位、JD、AI 结论，右侧是判岗画像" width="1600" height="1312" loading="lazy" decoding="async"></p>
+<p><img src="./assets/readmes/resume-ai/05-deliver.webp" alt="投递视图：正在看的岗位、整理过的 JD、AI 结论与介入按钮" width="1600" height="1312" loading="lazy" decoding="async"></p>
 <ul>
-<li>网页上点「开始」，你 Mac 上的执行器就在终端里自动走：下一张 → 读 JD → AI 按「判岗画像」判断 → 投或跳</li>
-<li><strong>关键词计划</strong>：按顺序翻，推荐页翻完换「AI产品经理」，再换「AI工程师」…… 一个翻完自动换下一个</li>
+<li>网页上点「开始」，你 Mac 上的执行器就在终端里自动走：下一张 → 读 JD → AI 按你的求职方向和判岗规则判断 → 投或跳</li>
+<li><strong>实时</strong>：正在看的岗位一目了然——JD 整理成「做什么 / 要求 / 加分项 / 福利」，招聘方（含猎头识别）和地址单列；AI 的结论、理由和它引用的 JD 原文会在正文里标出来，「希望投 / 不投」的词也会标记</li>
+<li><strong>判完之后</strong>三档：直接执行；留几秒给你看（倒计时里可以改判，或「停在这张」接手）；逐张确认。AI 还在判的时候也能先点「停在这张」或直接定投 / 跳</li>
+<li><strong>刚判过</strong>：最近 30 张随时点开回看 JD 和 AI 结论；AI 跳过、你觉得能投的，点「改投」（执行器在跑时排队，手上这张处理完就投）</li>
+<li><strong>出了事看得见</strong>：「今天发生了什么」按时间线记下开始、停下（带原因）、换关键词、出错、等网络；执行器停下会弹 Mac 通知；「待你复核」列出 AI 拿不准或拿薪资说事跳过的岗位，一键投或确认不投，改了判岗设置还能把今天跳过的按新设置重判；另有各关键词的产出表、每小时投递柱状图和 BOSS 登录 / 判岗服务 / Ego 三个状态灯</li>
+<li><strong>来源都翻完后</strong>：默认歇一会儿、刷新推荐页再来一轮（已投、已判过的自动略过，只看新冒出来的）；一轮下来一张新的都没有就停</li>
+<li><strong>设置</strong>按用途分六块：求职方向、搜索来源（关键词计划，一个翻完自动换下一个）、硬门槛（城市 / 薪资，不经过 AI）、判岗规则、运行方式（每天目标、判完之后）、执行器（版本、环境检测、附给 AI 的简历要点）</li>
 <li><strong>每天目标</strong>：投到这个数就停（BOSS 每天上限 150，按惯例最多 148）；遇到异常弹窗、超时、日上限也会立刻停</li>
-<li><strong>逐张确认</strong>（可选）：打开后每张判完先等你点投或跳，适合刚改完规则时盯几张</li>
-<li>页面上能看到今日进度、正在处理哪一张、今天的漏斗（看过 → 读 JD → AI 判投 → 投出）和跳过原因分布、实时动态、全部投递记录</li>
+<li>「记录」里是今日动态和全部投递档案，「实时」下方是今天的漏斗（看过 → 读 JD → AI 判投 → 投出）和跳过原因分布</li>
 </ul>
 <blockquote>
-<p>投递在你自己的 Mac 上执行，网页只是看板和遥控：页面上复制一行安装命令贴进终端，会装好并启动「本机执行器」（<code>runner/</code>，只用 macOS 自带的 python3 和 curl），终端里显示的 8 位配对码在网页输入一次即可。执行器只监听本机，关掉网页也照样跑，投递记录只存在你电脑上。它基于 <a href="https://github.com/taohuajianxian/boss-zhipin-assistant" target="_blank" rel="noopener">boss-zhipin-assistant</a> 的 Ego Lite 移植版，需要安装 Ego Lite 浏览器并登录 BOSS 直聘。本地开发用 <code>pnpm runner</code>（技能目录默认是项目根下的 <code>boss-zhipin-assistant-egolite/</code>）或 <code>pnpm runner:demo</code>（模拟 BOSS，不碰浏览器）。</p>
+<p>投递在你自己的 Mac 上执行（目前只支持 macOS），网页只是看板和遥控：页面上复制一行安装命令贴进终端，会装好并启动「本机执行器」（<code>runner/</code>，只用 macOS 自带的 python3 和 curl），终端里显示的 8 位配对码在网页输入一次即可。执行器只监听本机，关掉网页也照样跑，投递记录只存在你电脑上。它基于 <a href="https://github.com/taohuajianxian/boss-zhipin-assistant" target="_blank" rel="noopener">boss-zhipin-assistant</a> 的 Ego Lite 移植版，需要安装 Ego Lite 浏览器并登录 BOSS 直聘。本地开发用 <code>pnpm runner</code>（技能目录默认是项目根下的 <code>boss-zhipin-assistant-egolite/</code>）或 <code>pnpm runner:demo</code>（模拟 BOSS，不碰浏览器）。</p>
 </blockquote>
 <h3 id="user-content-经历先把事实攒下来">经历：先把事实攒下来</h3>
 <p><img src="./assets/readmes/resume-ai/06-library.webp" alt="经历视图：经历卡片，右侧是经历挖掘对话" width="1600" height="1000" loading="lazy" decoding="async"></p>
